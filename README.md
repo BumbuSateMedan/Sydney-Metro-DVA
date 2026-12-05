@@ -31,6 +31,10 @@ An announcement can be built by playing clips one after another:
 
 ## License
 
-This project is licensed under the Creative Commons Attribution 4.0 International License. See `LICENSE.md` for the full text.
+What the licence covers: my own work in this repo (the FL Studio arrangement, edits, sequencing and documentation). It is released under a Creative Commons 4.0 licence.
+
+What it doesn't cover: the original announcement voice recordings. They don't belong to me. Their owners (Sydney Metro / Transport for NSW and the voice talent) still hold all rights to them, and the Creative Commons licence does not apply to them. They're here for non-commercial fan and hobby use only.
+
+If you hold rights to any of this audio and want it removed, please open an issue and I'll take it down.
 
 This is a fan project and is not affiliated with or endorsed by Sydney Metro or Transport for NSW.
